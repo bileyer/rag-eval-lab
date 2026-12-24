@@ -1,4 +1,4 @@
-﻿# RAG 评测实验室
+# RAG 评测实验室
 
 一个可离线运行的小型 RAG 评测项目：用自建知识库和带证据标注的问题集，比较 **TF-IDF** 与 **BM25** 两种检索基线，并输出检索指标、badcase 和可视化报告。
 
@@ -161,6 +161,20 @@ RAG 出错时，可能是：
 > 在 20 篇合成文档、30 条问题上，TF-IDF 和 BM25 的 Hit@3 都是 0.9667，Recall@3 都是 0.9333；但 BM25 的 MRR 和 nDCG 略低。当前生成部分是抽取式 baseline，所以 Answer Char-F1 只有 0.27 左右，下一步要接 LLM 和 LLM-as-judge。
 
 **不要说**“我训练了大模型”或“我做了完整生产级 RAG 系统”。这个项目能证明的是：你知道怎么设计评测集、拆分指标、解释 badcase、写可复现实验。
+
+## 上传到 GitHub
+
+仓库已经初始化并完成首次 commit，只差创建远程仓库。
+
+1. 在 GitHub 新建一个 public repository，例如 `rag-eval-lab`
+2. 在本目录执行：
+
+```powershell
+git remote add origin https://github.com/<你的用户名>/rag-eval-lab.git
+git push -u origin main
+```
+
+如果 GitHub 默认分支不是 `main`，按 GitHub 页面提示调整。推送前确认 `data/sample` 里只有合成数据，没有个人真实数据。
 
 ## 数据说明
 
