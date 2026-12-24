@@ -1,0 +1,32 @@
+[
+  {
+    "retriever": "tfidf",
+    "k": 1,
+    "num_questions": 30,
+    "num_multi_hop": 6,
+    "hit_at_k": 0.9666666666666667,
+    "recall_at_k": 0.8666666666666667,
+    "precision_at_k": 0.9666666666666667,
+    "mrr": 0.9666666666666667,
+    "ndcg_at_k": 0.9666666666666667,
+    "avg_latency_ms": 0.05700999948506554,
+    "retrieval_failures": 1,
+    "answer_char_f1": 0.3289689535636732,
+    "answer_exact_match": 0.0
+  },
+  {
+    "retriever": "bm25",
+    "k": 1,
+    "num_questions": 30,
+    "num_multi_hop": 6,
+    "hit_at_k": 0.9333333333333333,
+    "recall_at_k": 0.8333333333333334,
+    "precision_at_k": 0.9333333333333333,
+    "mrr": 0.9333333333333333,
+    "ndcg_at_k": 0.9333333333333333,
+    "avg_latency_ms": 0.0443666591309011,
+    "retrieval_failures": 2,
+    "answer_char_f1": 0.3173247176683789,
+    "answer_exact_match": 0.0
+  }
+]

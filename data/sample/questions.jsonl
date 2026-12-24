@@ -1,0 +1,30 @@
+{"question_id":"q01","question":"RAG 是什么？","question_type":"single_hop","gold_doc_ids":["doc01"],"gold_answer":"检索增强生成，先检索外部知识库，再让大模型基于检索材料生成答案。"}
+{"question_id":"q02","question":"RAG 在生成答案前要先做什么？","question_type":"single_hop","gold_doc_ids":["doc01"],"gold_answer":"先在外部知识库中检索相关材料，把检索结果作为上下文交给大模型。"}
+{"question_id":"q03","question":"文档切分里的 chunk size 和 overlap 分别控制什么？","question_type":"single_hop","gold_doc_ids":["doc02"],"gold_answer":"chunk size 控制片段长度，overlap 控制相邻片段的重叠部分。"}
+{"question_id":"q04","question":"Embedding 在 RAG 中起什么作用？","question_type":"single_hop","gold_doc_ids":["doc03"],"gold_answer":"把文本映射到向量空间，让语义相近的文本距离更近，用于语义检索。"}
+{"question_id":"q05","question":"向量数据库主要解决什么问题？","question_type":"single_hop","gold_doc_ids":["doc04"],"gold_answer":"存储文本向量和元数据，支持近似最近邻搜索和元数据过滤。"}
+{"question_id":"q06","question":"BM25 会考虑哪些因素？","question_type":"single_hop","gold_doc_ids":["doc05"],"gold_answer":"词频、逆文档频率和文档长度归一化。"}
+{"question_id":"q07","question":"TF-IDF 的核心思想是什么？","question_type":"single_hop","gold_doc_ids":["doc06"],"gold_answer":"用词频乘以逆文档频率表示词项重要性，生成稀疏向量。"}
+{"question_id":"q08","question":"Hit@k 表示什么？","question_type":"single_hop","gold_doc_ids":["doc07"],"gold_answer":"前 k 条检索结果中至少有一条正确证据。"}
+{"question_id":"q09","question":"MRR 怎么理解？","question_type":"single_hop","gold_doc_ids":["doc07"],"gold_answer":"第一条正确证据排名倒数的平均值。"}
+{"question_id":"q10","question":"Recall@k 衡量什么？","question_type":"single_hop","gold_doc_ids":["doc07"],"gold_answer":"正确证据被前 k 条结果覆盖的比例。"}
+{"question_id":"q11","question":"Rerank 通常放在检索流程的什么位置？","question_type":"single_hop","gold_doc_ids":["doc08"],"gold_answer":"放在初步召回之后，对少量候选片段重新打分排序。"}
+{"question_id":"q12","question":"RAG 提示词如何约束模型在证据不足时回答？","question_type":"single_hop","gold_doc_ids":["doc09"],"gold_answer":"明确要求模型只依据给定材料回答，证据不足时说明无法确认。"}
+{"question_id":"q13","question":"RAG 中的幻觉是什么？","question_type":"single_hop","gold_doc_ids":["doc10"],"gold_answer":"模型生成了不受输入材料或事实支持的內容。"}
+{"question_id":"q14","question":"Faithfulness 忠实度关注什么？","question_type":"single_hop","gold_doc_ids":["doc11"],"gold_answer":"答案是否被检索到的上下文支持，通常按 claim 级别检查。"}
+{"question_id":"q15","question":"拒答在 RAG 中是什么意思？","question_type":"single_hop","gold_doc_ids":["doc12"],"gold_answer":"证据不足时明确说明无法从知识库确认，而不是强行编造。"}
+{"question_id":"q16","question":"RAG 的检索层常用哪些指标？","question_type":"single_hop","gold_doc_ids":["doc13"],"gold_answer":"Hit@k、Recall@k、MRR 和 nDCG。"}
+{"question_id":"q17","question":"RAG 的生成层常用哪些指标？","question_type":"single_hop","gold_doc_ids":["doc13"],"gold_answer":"答案正确性、忠实度、相关性、引用和拒答。"}
+{"question_id":"q18","question":"Agent 工具调用大致是怎样的流程？","question_type":"single_hop","gold_doc_ids":["doc14"],"gold_answer":"模型选择工具和参数，读取工具返回结果后继续推理，可能循环调用。"}
+{"question_id":"q19","question":"Agent 记忆一般分为哪两类？","question_type":"single_hop","gold_doc_ids":["doc15"],"gold_answer":"短期对话记忆和长期记忆。"}
+{"question_id":"q20","question":"多智能体系统常见的协作方式是什么？","question_type":"single_hop","gold_doc_ids":["doc16"],"gold_answer":"多个不同职责的 Agent 通过编排消息、共享状态和终止条件协作。"}
+{"question_id":"q21","question":"查询改写可能带来什么风险？","question_type":"single_hop","gold_doc_ids":["doc17"],"gold_answer":"可能引入语义漂移，因此要和原始查询一起评测并保留回退方案。"}
+{"question_id":"q22","question":"RAG 的延迟通常由哪些环节组成？","question_type":"single_hop","gold_doc_ids":["doc18"],"gold_answer":"查询改写、检索、rerank、上下文拼接和模型生成等环节。"}
+{"question_id":"q23","question":"RAG 系统如何降低提示注入风险？","question_type":"single_hop","gold_doc_ids":["doc19"],"gold_answer":"校验用户权限、隔离和清洗上下文、检测敏感信息并保留审计日志。"}
+{"question_id":"q24","question":"人工评测 RAG 时通常怎么打分？","question_type":"single_hop","gold_doc_ids":["doc20"],"gold_answer":"用分项 rubric 对正确性、完整性、忠实度和可读性打分，并抽检一致性。"}
+{"question_id":"q25","question":"RAG 为什么能降低幻觉？还有哪些失败可能？","question_type":"multi_hop","gold_doc_ids":["doc01","doc10"],"gold_answer":"它把检索到的外部证据作为上下文；但仍可能因检索错误、上下文截断、提示约束不足或模型忽略证据而失败。"}
+{"question_id":"q26","question":"如果答案出错，怎样判断是检索问题还是生成问题？","question_type":"multi_hop","gold_doc_ids":["doc07","doc13"],"gold_answer":"先看检索层的 Hit、Recall、MRR，再看生成层的正确性、忠实度、引用和拒答，分层定位失败环节。"}
+{"question_id":"q27","question":"Chunk 切分和 rerank 在 RAG 流程中分别承担什么作用？","question_type":"multi_hop","gold_doc_ids":["doc02","doc08"],"gold_answer":"chunk 决定检索片段的大小和重叠；rerank 在召回后对少量候选重新打分排序。"}
+{"question_id":"q28","question":"BM25 和 Embedding 检索各适合什么场景？","question_type":"multi_hop","gold_doc_ids":["doc05","doc03"],"gold_answer":"BM25 适合精确术语匹配的 lexical baseline；Embedding 更适合语义相似和同义改写。"}
+{"question_id":"q29","question":"拒答和幻觉之间有什么关系？","question_type":"multi_hop","gold_doc_ids":["doc10","doc12"],"gold_answer":"拒答是证据不足时的安全输出；拒绝过度可能保守，但强行回答会增加编造风险。"}
+{"question_id":"q30","question":"Agent 记忆和多智能体系统有什么区别？","question_type":"multi_hop","gold_doc_ids":["doc15","doc16"],"gold_answer":"记忆负责保存当前上下文和长期信息；多智能体是多个不同职责 Agent 的编排协作。"}
