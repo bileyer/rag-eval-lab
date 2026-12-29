@@ -67,6 +67,11 @@ python scripts/run_retrieval_eval.py --k 1 --output-dir reports\k1
 
 这些分数只来自 20 篇合成文档，语料规模很小，不能代表真实业务效果。它的价值在于**评测流程可复现、指标解释清楚、badcase 可以定位**。
 
+示例图表和报告：
+
+- [打开检索评测报告](reports/retrieval_eval_report.md)
+- ![metrics](reports/metrics.svg)
+
 ## 项目结构
 
 ```text
