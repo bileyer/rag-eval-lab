@@ -68,9 +68,9 @@ def write_markdown_report(
     lines.append("- **nDCG@k**：考虑正确证据位置的排序质量。")
     lines.append("- **Answer Char-F1**：离线抽取式回答与标准答案的字二元组 F1，仅用于 smoke test。")
     lines.append("")
-    lines.append("## 面试时可讲的结论\n")
+    lines.append("## 结论\n")
     lines.append(
-        "1. 我把 RAG 评测拆成检索、生成、系统三层；当前仓库实现检索指标和可重复的答案 baseline。\n"
+        "1. 本项目把 RAG 评测拆成检索、生成、系统三层；当前实现检索指标和可重复的答案 baseline。\n"
         "2. 评测集包含单跳和多跳问题，按证据文档标注 gold_doc_ids。\n"
         "3. 同一评测集同时跑 TF-IDF 和 BM25，比较 Hit/Recall/MRR/nDCG，并输出 badcase。\n"
         "4. 当前限制：生成部分是可运行的抽取式基线，不是 LLM；下一步接 LLM-as-judge，"

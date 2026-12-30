@@ -9,7 +9,7 @@
     "precision_at_k": 0.36666666666666664,
     "mrr": 0.9666666666666667,
     "ndcg_at_k": 0.9408764795176973,
-    "avg_latency_ms": 0.05461333397155007,
+    "avg_latency_ms": 0.1060166658135131,
     "retrieval_failures": 1,
     "answer_char_f1": 0.27535916119022974,
     "answer_exact_match": 0.0
@@ -24,7 +24,7 @@
     "precision_at_k": 0.36666666666666664,
     "mrr": 0.95,
     "ndcg_at_k": 0.9258981642750187,
-    "avg_latency_ms": 0.055346672888845205,
+    "avg_latency_ms": 0.034943329713617764,
     "retrieval_failures": 1,
     "answer_char_f1": 0.2717135436019236,
     "answer_exact_match": 0.0
