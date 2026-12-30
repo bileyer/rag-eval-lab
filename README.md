@@ -167,19 +167,11 @@ RAG 出错时，可能是：
 
 **不要说**“我训练了大模型”或“我做了完整生产级 RAG 系统”。这个项目能证明的是：你知道怎么设计评测集、拆分指标、解释 badcase、写可复现实验。
 
-## 上传到 GitHub
+## GitHub 仓库
 
-仓库已经初始化并完成首次 commit，只差创建远程仓库。
+<https://github.com/bileyer/rag-eval-lab>
 
-1. 在 GitHub 新建一个 public repository，例如 `rag-eval-lab`
-2. 在本目录执行：
-
-```powershell
-git remote add origin https://github.com/<你的用户名>/rag-eval-lab.git
-git push -u origin main
-```
-
-如果 GitHub 默认分支不是 `main`，按 GitHub 页面提示调整。推送前确认 `data/sample` 里只有合成数据，没有个人真实数据。
+仓库为 public，包含项目代码、示例数据、评测报告和本说明。`data/sample` 是自建合成语料，不包含真实患者、客户或公司内部数据。
 
 ## 数据说明
 
