@@ -92,8 +92,6 @@ python scripts/run_retrieval_eval.py --k 1 --output-dir reports\k1
 │  ├─ test_metrics.py
 │  └─ test_retrievers.py
 ├─ reports/             # 运行后生成
-├─ docs/
-│  └─ INTERVIEW_STORY.md
 ├─ requirements.txt
 └─ README.md
 ```
@@ -150,22 +148,6 @@ RAG 出错时，可能是：
 4. 增加向量检索（embedding）和 rerank
 5. 做一个 Streamlit/FastAPI 页面展示逐题结果
 6. 扩大语料到 100+ 文档、100+ 问题，重新校准指标
-
-## 面试时怎么讲
-
-先说清楚边界：
-
-> 这是一个 RAG 评测练习项目，主要实现检索层评测和离线答案 baseline，不是生产系统，也没有假装是 LLM 生成。
-
-再讲三层：
-
-> 我把 RAG 评测分成检索、生成、系统三层。检索看 Hit@k、Recall@k、MRR、nDCG；生成看正确性、忠实度、引用和拒答；系统看延迟和成本。
-
-最后讲结果和不足：
-
-> 在 20 篇合成文档、30 条问题上，TF-IDF 和 BM25 的 Hit@3 都是 0.9667，Recall@3 都是 0.9333；但 BM25 的 MRR 和 nDCG 略低。当前生成部分是抽取式 baseline，所以 Answer Char-F1 只有 0.27 左右，下一步要接 LLM 和 LLM-as-judge。
-
-**不要说**“我训练了大模型”或“我做了完整生产级 RAG 系统”。这个项目能证明的是：你知道怎么设计评测集、拆分指标、解释 badcase、写可复现实验。
 
 ## GitHub 仓库
 
